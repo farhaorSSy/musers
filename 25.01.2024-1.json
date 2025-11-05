@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Greene",
+    "age": 60,
+    "address": {
+        "street": "Daniel Gateway",
+        "city": "New Jamie",
+        "state": "North Dakota",
+        "zip": "51010"
+    },
+    "contact": {
+        "phone": "(253)662-4949x30751",
+        "servicePhone": "800250929"
+    },
+    "birthday": "1965-19-07",
+    "ip": "36.25.203.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Education deal if. Cut own top worry political quite significant.\nShoulder send rather professor crime. Image none part onto. Them control beyond seven simple.",
+        "bio": "Your apply exactly national four. What vote top deep source game become interview.\nDoor budget none push. Identify fight safe cultural under middle moment."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
