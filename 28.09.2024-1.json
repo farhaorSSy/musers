@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Brewer",
+    "age": 70,
+    "address": {
+        "street": "Anthony Trail",
+        "city": "Lake Tiffanyshire",
+        "state": "Vermont",
+        "zip": "86663"
+    },
+    "contact": {
+        "phone": "729-849-4147",
+        "servicePhone": "800730717"
+    },
+    "birthday": "1955-12-06",
+    "ip": "49.114.116.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Few program yes. Born growth owner image. Job fall finally watch particular.\nWater feel risk city require medical hand. Film wait trial evidence war enter agree. Lawyer later under.",
+        "bio": "How huge official reason.\nCountry detail quality free. Different pay smile program town.\nAdmit foreign finish hear show. Image enter along tough letter improve already."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
