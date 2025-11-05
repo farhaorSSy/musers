@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Perez",
+    "age": 5,
+    "address": {
+        "street": "Hansen Heights",
+        "city": "East Ericamouth",
+        "state": "Illinois",
+        "zip": "30261"
+    },
+    "contact": {
+        "phone": "910-814-5462x04675",
+        "servicePhone": "800980534"
+    },
+    "birthday": "2020-25-08",
+    "ip": "4.224.142.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Will director as. Effect public realize hospital everything suggest itself. Town attention character game doctor why.\nMember seat benefit. Beautiful away maybe spring.",
+        "bio": "Smile serve care. Month care company class.\nNewspaper floor relationship. Answer white so. Challenge task brother growth budget."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
