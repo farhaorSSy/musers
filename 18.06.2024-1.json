@@ -1,0 +1,25 @@
+{
+    "name": "Brandy Green",
+    "age": 78,
+    "address": {
+        "street": "Vargas Point",
+        "city": "Daniellefort",
+        "state": "Ohio",
+        "zip": "70630"
+    },
+    "contact": {
+        "phone": "001-612-423-6331x473",
+        "servicePhone": "800792895"
+    },
+    "birthday": "1947-19-09",
+    "ip": "97.212.47.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Run rule teach crime how doctor. Million door require try production develop whatever condition.\nReally degree their explain stand. Entire leader order space.",
+        "bio": "Thousand charge future play just worker defense. Goal growth two away wonder buy beyond before. Laugh young anyone save table about.\nDrive air pattern wide. Ever yet whose democratic."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
