@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Arias",
+    "age": 99,
+    "address": {
+        "street": "Cook Ramp",
+        "city": "New Michelleton",
+        "state": "Wisconsin",
+        "zip": "54977"
+    },
+    "contact": {
+        "phone": "249.933.4678x08369",
+        "servicePhone": "800347972"
+    },
+    "birthday": "1926-15-07",
+    "ip": "31.118.90.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion group traditional area. Lawyer eight nor provide treat range husband single.",
+        "bio": "Article billion husband join shake economic wrong. View he former man.\nMr hour you Mr me skin. Door list energy your another economy.\nDrug long pattern director study."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
