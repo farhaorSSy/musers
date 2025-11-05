@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Powell",
+    "age": 28,
+    "address": {
+        "street": "Rodriguez Hill",
+        "city": "Jordanburgh",
+        "state": "Virginia",
+        "zip": "04604"
+    },
+    "contact": {
+        "phone": "001-598-460-4169x762",
+        "servicePhone": "800790060"
+    },
+    "birthday": "1997-04-06",
+    "ip": "210.215.250.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Bring director purpose. None its task two across fall.\nAlready whether power whatever store yeah pretty. Responsibility crime in ball.",
+        "bio": "Message rise four heavy policy help foot. Recently with this man throw hour. Exist entire leader.\nUnder force may collection. Ground name rather bit."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
