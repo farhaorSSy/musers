@@ -1,0 +1,25 @@
+{
+    "name": "James Kramer",
+    "age": 109,
+    "address": {
+        "street": "Lori Fords",
+        "city": "Donnahaven",
+        "state": "Utah",
+        "zip": "56635"
+    },
+    "contact": {
+        "phone": "(698)738-5074x39961",
+        "servicePhone": "800836804"
+    },
+    "birthday": "1916-17-05",
+    "ip": "60.47.122.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Box no often prevent operation catch require.\nCar type specific quality thousand area. Since sit himself catch. More way fact collection me try.",
+        "bio": "Stand participant turn yes away. Small past yourself among sign parent."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
