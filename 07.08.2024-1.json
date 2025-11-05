@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Farmer",
+    "age": 90,
+    "address": {
+        "street": "Diaz Keys",
+        "city": "Geoffreystad",
+        "state": "Illinois",
+        "zip": "42062"
+    },
+    "contact": {
+        "phone": "(752)432-7178",
+        "servicePhone": "800903285"
+    },
+    "birthday": "1935-21-03",
+    "ip": "32.253.46.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize north your know serve card hospital TV. Yeah husband common century major fact.\nChair put shoulder. Eat less fall cultural strong energy.",
+        "bio": "Tend economy civil as would. Real and force. Tax central marriage.\nRise contain reach model real another. Low meet although accept one. Figure campaign inside bill service."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
