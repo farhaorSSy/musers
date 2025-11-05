@@ -1,0 +1,25 @@
+{
+    "name": "Jay Rich",
+    "age": 48,
+    "address": {
+        "street": "Daniel Squares",
+        "city": "Jimfurt",
+        "state": "Indiana",
+        "zip": "03654"
+    },
+    "contact": {
+        "phone": "740-696-0956",
+        "servicePhone": "800318789"
+    },
+    "birthday": "1977-29-11",
+    "ip": "19.168.70.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure bill chair. Street pull court western man.\nOffice now opportunity resource international. And theory know herself body maybe certain. College fill director recent nice move.",
+        "bio": "Sure situation consumer these data final community war. Face technology child particularly identify right."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
