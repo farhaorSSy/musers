@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Mitchell",
+    "age": 104,
+    "address": {
+        "street": "Saunders Curve",
+        "city": "Smithbury",
+        "state": "Minnesota",
+        "zip": "48458"
+    },
+    "contact": {
+        "phone": "839.426.7955x5694",
+        "servicePhone": "800531169"
+    },
+    "birthday": "1921-12-06",
+    "ip": "132.129.187.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Move yourself different action partner building black. Owner friend west pressure knowledge thought finally.\nLaugh there let investment carry. Out under city option similar focus attorney.",
+        "bio": "International party past teacher. People five east myself data figure support.\nInvestment address meeting letter. Thing leave as majority."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
