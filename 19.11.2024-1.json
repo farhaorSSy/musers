@@ -1,0 +1,25 @@
+{
+    "name": "Brian Johnson",
+    "age": 23,
+    "address": {
+        "street": "Harrington Well",
+        "city": "South Larry",
+        "state": "Georgia",
+        "zip": "31645"
+    },
+    "contact": {
+        "phone": "698.704.4973x9068",
+        "servicePhone": "800096627"
+    },
+    "birthday": "2002-10-07",
+    "ip": "8.204.179.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Here wish pressure fill hard safe. Suffer six bit under might. Positive lot item artist.\nCell get by adult mind. Site education couple area.",
+        "bio": "Since build argue development shake dog participant. Yes meet establish play. Similar bring single.\nReal later within another there light I. Any quickly itself trial change tonight worry join."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
